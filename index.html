@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+      .container {
+        display: flex;
+        flex-direction: coloum;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 40px;
+        background-color: greenyellow;
+        width: 100%;
+        height: 100%;
+        padding: 20px;
+      }
+      
+      .item {
+        justify-content: center;
+        align-items: center;
+        width: 95%;
+        background-color: red;
+        height: 200px;
+        display: flex;
+        gap: 10px;
+      }
+      
+       #item-1 {
+           background-color: white;
+       }
+       #item-2 {
+          background-color: greenyellow;
+       }
+       #item-3 {
+         background-color: pink;
+       }
+       .inside {
+         background-color: red;
+         width: 30%;
+         height: 150px;
+         gap: 10px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+       }
+       .middle{
+         background-color: black;
+         width: 40%;
+         height: 80%;
+       }
+       .block{
+         background-color: purple;
+         width: 100%;
+         height: 100%;
+         padding: 10px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         flex-direction: column;
+         gap: 10px;
+       }
+       .double{
+         background-color: white;
+         width: 100%;
+         height:50%;
+       }
+       .size{
+         background-color: blue;
+         width: 30%;
+         height: 80%;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         gap: 10px;
+       }
+       .front{
+         background-color: orange;
+        width: 100%;
+        height: 100%;
+       }
+   </style>
+
+   <title>documents</title> 
+</head>
+<body>
+
+  <div class="container">
+    <div class="item" id="item-1">
+      <div class="inside"></div>
+      <div class="inside">
+      <div class="middle"></div>
+      <div class="middle"></div>
+      </div>
+      <div class="inside"></div>
+    </div>
+    <div class="item" id="item-2">
+      <div class="block">
+        <h1>ABOUT ME</h1>
+        <p>I am Mercy by name,an aspiring front end developer.</p>
+      </div>
+      <div class="block">
+        <div class="double"><p>Hoping to learn more interesting things about programming</p>
+        </div>
+        <div class="double">
+          <p>I really appreciate the opportunity given to me.</p>
+        </div>
+      </div>
+    </div>
+    <div class="item" id="item-3">
+      <div class="size"></div>
+      <div class="size">
+        <div class="front"></div>
+        <div class="front"></div>
+      </div>
+      <div class="size"></div>
+    </div>
+  </div>
+
+  
+  
+  
+  
+  
+  
+ </body>
+ </html>
+ 
+
